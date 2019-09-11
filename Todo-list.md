@@ -1,0 +1,1 @@
+- Add Constructor.io copyright header to distributed bundle file
