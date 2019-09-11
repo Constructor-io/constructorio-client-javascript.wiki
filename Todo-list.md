@@ -1,2 +1,2 @@
 - Add Constructor.io copyright header to distributed bundle file
-- Define README.
+- Define README
