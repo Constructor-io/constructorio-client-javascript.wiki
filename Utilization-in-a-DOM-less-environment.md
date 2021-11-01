@@ -18,5 +18,5 @@ const instance = new ConstructorIO({
 | --- | :---: | --- | --- |
 | `apiKey` | ✔ | string | A string provided by a Constructor.io employee corresponding to the index to retrieve data from |
 | `clientId` | ✔ | string | A unique string of randomly generated characters to anonymously identify a user. Implementation within `constructorio-identity` may be found [here](https://github.com/Constructor-io/constructorio-identity/blob/master/src/constructorio-id.js#L126)
-| `sessionId` | ✔ | integer | An integer (starting with `1`) that notes a user's current "session". This value should be incremented after 30 minutes of inactivity. Implementation within `constructorio-identity` may be found [here](https://github.com/Constructor-io/constructorio-identity/blob/master/src/constructorio-id.js#L191)
+| `sessionId` | ✔ | integer | An integer (starting with `1`) that notes a user's current session. This value should be incremented after 30 minutes of inactivity. Implementation within `constructorio-identity` may be found [here](https://github.com/Constructor-io/constructorio-identity/blob/master/src/constructorio-id.js#L191)
 | `userId` | | string | A string corresponding to an internal unique user identifier for logged in customers. This helps Constructor to carry over any learnings for a user account across devices.
