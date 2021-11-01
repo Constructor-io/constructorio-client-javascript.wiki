@@ -2,7 +2,7 @@ _Available in version 2.20.0 and above_
 
 Utilizing `constructorio-client-javascript` within a DOM-less environment (such as React Native) is supported, though there are some notes to be aware of.
 
-`constructorio-client-javascript` makes use of DOM features (specifically, cookies and local storage) in order to store parameters utilized to personalize results. When operating outside of a traditional DOM based environment, these parameters cannot be persisted and will need to be supplied by the host environment through a custom implementation when instantiating the client.
+`constructorio-client-javascript` makes use of DOM features (specifically, cookies and local storage) in order to store parameters utilized to personalize results. When operating outside of a traditional DOM based environment, these parameters cannot be persisted and will need to be supplied through a custom implementation when instantiating the client.
 
 For example:
 ```javascript
